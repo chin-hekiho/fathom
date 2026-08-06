@@ -1,0 +1,30 @@
+{
+  "name": "fathom",
+  "version": "0.1.0",
+  "description": "Terminal AI coding agent powered by DeepSeek, speaking MCP (Model Context Protocol) to reach tools.",
+  "type": "module",
+  "bin": {
+    "fathom": "./bin/fathom.js"
+  },
+  "scripts": {
+    "start": "tsx bin/fathom.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "openai": "^4.68.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
